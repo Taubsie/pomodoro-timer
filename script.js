@@ -1,4 +1,4 @@
-const startSeconds = 5;
+const startSeconds = 60*60;
 const defaultBackground = "button.png"; // TODO change
 const warningSound = new Audio("warning.mp3");
 warningSound.volume = 0.5;
