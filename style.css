@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    height: 100vh;
+    transition: background-image 0.5s ease-in-out;
+    background-color: slategray;
+    font-family: Arial, sans-serif;
+}
+
+.overlay {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(6px);
+    color: white;
+}
+
+#timer {
+    /* (min-size, preferred-size, max-size) */
+    font-size: clamp(3rem, 15vw, 10rem);
+    margin-bottom: 2vh; /* Scales margin with height */
+    font-weight: bold;
+}
+
+button {
+    /* Scale padding and font-size based on screen width */
+    padding: clamp(8px, 1.5vw, 20px) clamp(15px, 3vw, 40px);
+    margin: 10px;
+    font-size: clamp(0.9rem, 2vw, 1.5rem);
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    backdrop-filter: blur(4px);
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Ensure buttons wrap on very small screens */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}

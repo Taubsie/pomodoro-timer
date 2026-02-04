@@ -1,0 +1,11 @@
+[
+  {
+    "name": "First one",
+    "file": "bg1.jpg"
+  },
+  {
+    "name": "Test button",
+    "file": "button.png",
+    "default": true
+  }
+]
